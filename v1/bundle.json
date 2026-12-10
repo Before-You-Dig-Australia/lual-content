@@ -1,13 +1,17 @@
 {
   "schemaVersion": "1.0.0",
   "minAppVersion": {
+    "ios": "3.0.0",
+    "android": "3.0.0"
+  },
+  "latestAppVersion": {
     "ios": "9.9.9",
     "android": "9.9.9"
   },
-  "updateMessages": { 
-    "block": "Test block from lual-content. Ignore." 
+  "updateMessages": {
+    "notice": "Test notice from lual-content. Ignore."
   },
-  "publishedAt": "2026-12-11T09:00:00+10:00",
+  "publishedAt": "2026-12-11T12:00:00+10:00",
   "menu": [
     {
       "kind": "map",
