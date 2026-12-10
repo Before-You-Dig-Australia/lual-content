@@ -1,7 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "minAppVersion": "0.1.0",
-  "publishedAt": "2026-11-17T03:35:00Z",
+  "minAppVersion": {
+    "ios": "9.9.9",
+    "android": "9.9.9"
+  },
+  "updateMessages": { 
+    "block": "Test block from lual-content. Ignore." 
+  },
+  "publishedAt": "2026-12-11T09:00:00+10:00",
   "menu": [
     {
       "kind": "map",
@@ -112,7 +118,7 @@
       "blocks": [
         {
           "type": "heading",
-          "text": "What happens if overhead or underground powerlines are contacted? And some additonal text!"
+          "text": "What happens if overhead or underground powerlines are contacted"
         },
         {
           "type": "list",
@@ -910,7 +916,7 @@
       "blocks": [
         {
           "type": "box",
-          "html": "<p>Did You Know....Working in close proximity to powerlines, above or below the ground, has its hazards.</p><p>Each year, the workers in the Cotton Industry come in contact with electricity assets.</p><p>This includes contact with poles, wires and pillar boxes by vehicles, the loads they are carrying or their associated plant. Contact can occur during harvesting, spraying, moving machinery and plant from one location to another or when irrigating.</p>"
+          "html": "<p>Working in close proximity to powerlines, above or below the ground, has its hazards.</p><p>Each year, the workers in the Cotton Industry come in contact with electricity assets.</p><p>This includes contact with poles, wires and pillar boxes by vehicles, the loads they are carrying or their associated plant. Contact can occur during harvesting, spraying, moving machinery and plant from one location to another or when irrigating.</p>"
         },
         {
           "type": "image",
