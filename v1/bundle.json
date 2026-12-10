@@ -4,14 +4,7 @@
     "ios": "3.0.0",
     "android": "3.0.0"
   },
-  "latestAppVersion": {
-    "ios": "9.9.10",
-    "android": "9.9.10"
-  },
-  "updateMessages": {
-    "notice": "Test notice at large text from lual-content. Ignore. A longer message, to check that the notice wraps at 200% text size."
-  },
-  "publishedAt": "2026-12-11T14:00:00+10:00",
+  "publishedAt": "2026-12-11T15:00:00+10:00",
   "menu": [
     {
       "kind": "map",
