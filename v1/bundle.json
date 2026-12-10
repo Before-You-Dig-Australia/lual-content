@@ -1,18 +1,17 @@
 {
   "schemaVersion": "1.0.0",
   "minAppVersion": {
-    "ios": "9.9.9",
-    "android": "9.9.9"
+    "ios": "3.0.0",
+    "android": "3.0.0"
   },
   "latestAppVersion": {
     "ios": "9.9.10",
     "android": "9.9.10"
   },
   "updateMessages": {
-    "block": "Test block at large text from lual-content. Ignore. This message is long on purpose, close to the 300-character limit, to check that it wraps and that the screen scrolls at 200% text size, with Update and Call 000 still reachable below it. Nothing here needs doing. Ignore this test message please.",
-    "notice": "Test notice at large text from lual-content. Ignore."
+    "notice": "Test notice at large text from lual-content. Ignore. A longer message, to check that the notice wraps at 200% text size."
   },
-  "publishedAt": "2026-12-11T13:00:00+10:00",
+  "publishedAt": "2026-12-11T14:00:00+10:00",
   "menu": [
     {
       "kind": "map",
